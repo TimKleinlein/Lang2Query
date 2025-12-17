@@ -1,0 +1,90 @@
+Individuals over the age of 60 who are female.
+Anyone with a diagnosis of non-insulin-dependent diabetes mellitus.
+People who smoke or whose marital status is single.
+Those whose most recent serum creatinine measurement was greater than 1.5 mg/dL.
+People with LDL cholesterol under 100 mg/dL and who never had HDL cholesterol equal to 40 mg/dL.
+Individuals whose profession is doctor and whose highest education attained is university.
+Those whose latest echocardiogram reported an ejection fraction of 45% or less.
+People who were taking a 20 MG atorvastatin oral tablet at least once per day.
+Cases where albumin was at least 3.5 g/dL while fibrinogen did not exceed 400 mg/dL.
+Anyone with either obesity or steatohepatitis.
+People whose average blood glucose exceeded 180 mg/dL in any 2-week interval.
+Individuals whose average HbA1c was higher than 7% across a 6-week period.
+Those whose average serum creatinine went above 1.3 mg/dL within 3 weeks.
+Patients showing average LDL cholesterol of at least 160 mg/dL during 100 days.
+People whose mean ejection fraction was below 40% over a 6-week period.
+Individuals with an average systolic pulmonary artery pressure greater than 40 mmHg within 4 weeks.
+Anyone who took more than 2 tablets per day on average of metformin hydrochloride 500 MG within 30 days.
+Those whose average platelet count dropped below 100 ×10³/µL within a 100-day timeframe.
+People whose mean albumin level was less than 3 g/dL across 8 weeks.
+Cases where the average stroke volume fell below 50 mL in any 1-week period.
+Individuals who experienced blood glucose values above 200 mg/dL on at least three occasions within a single week.
+People whose HbA1c exceeded 7% at least twice over a 10-week period.
+Those with serum creatinine levels above 2 mg/dL on two or more occasions within 6 weeks.
+Cases where platelet counts fell below 100 ×10³/µL at least three times over a 2-week span.
+Subjects whose ejection fraction was below 35% on at least two measurements within 100 days.
+Individuals who had hypercholesterolemia documented at least four times within 5 weeks.
+People who were taking sotalol hydrochloride 80 MG oral tablets more than once per day on at least five separate days within 3 weeks.
+Cases where C-reactive protein exceeded 10 mg/dL at least twice in a 6-week interval.
+Individuals whose serum sodium dropped below 130 mmol/L at least two times within a 1-week period.
+People whose stroke volume was recorded as less than 50 mL on at least two occasions within 2 weeks.
+Anyone with a diagnosis of heart failure at any point in time.
+Subjects with no prior history of steatohepatitis.
+Individuals who had blood glucose (serum/plasma) measurements performed at least 10 times.
+People who had HbA1c checked no more than twice.
+Cases of individuals who had an echocardiogram performed with a documented ejection fraction.
+Those with no history of serum creatinine testing.
+Individuals who were prescribed metformin hydrochloride 500 MG oral tablets on at least five different occasions.
+People who had C-reactive protein measured at least once.
+Individuals who were never given a diagnosis of hypertensive disease.
+Cases with platelet counts recorded more than 20 separate times.
+Individuals whose serum creatinine rose by more than 0.5 mg/dL across repeated measurements.
+People whose LDL cholesterol dropped by at least 20 mg/dL over time.
+Anyone whose marital status changed at some point.
+Individuals whose spoken language shifted from Italian to English.
+People who stopped being smokers.
+Cases where the dose of atorvastatin 40 MG oral tablets increased or decreased by more than 2 tablets per day within a single week.
+Individuals whose hemoglobin decreased by at least 2 g/dL between two separate tests.
+People who began treatment with metformin hydrochloride 500 MG oral tablets and later escalated the dose to 1000 MG oral tablets.
+Subjects whose ejection fraction fell by more than 10 percentage points over time.
+Individuals who changed occupation from unemployed to teacher.
+Individuals whose serum creatinine rose by more than 0.3 mg/dL within 2 days.
+People whose blood glucose increased by at least 50 mg/dL within a week.
+Those whose hemoglobin dropped by at least 2 g/dL over the course of 1 week.
+Subjects whose ejection fraction fell by more than 5 percentage points within 3 weeks.
+Cases where the platelet count declined by at least 30 ×10³/µL within 7 days.
+Individuals who were treated with ramipril 10 MG oral tablets at a dose of at least 2 tablets/day on two or more occasions.
+People diagnosed with fatty liver who, within 10 weeks of diagnosis, began smoking.
+Cases where serum sodium decreased by at least 5 mmol/L in 24 hours.
+Individuals whose LDL cholesterol rose by at least 30 mg/dL within 6 weeks.
+Subjects whose left-ventricular end-diastolic volume went up by at least 20 mL within 1 week.
+People whose blood glucose exceeded 180 mg/dL and, within the next 2 weeks, had HbA1c above 7%.
+Individuals with a diagnosis of hypertensive disease, followed anytime later by an echocardiogram showing ejection fraction under 40%.
+Cases where serum creatinine was above 2 mg/dL and albumin below 3.5 g/dL at the same time.
+People prescribed 1 atorvastatin 20 MG oral tablet per day who, within 3 weeks, still had LDL cholesterol above 160 mg/dL.
+Subjects diagnosed with obesity who, during the same time, had fasting glucose above 126 mg/dL.
+Individuals prescribed 2 tablets/day of ramipril 10 MG who, in the following 20 weeks, developed serum potassium above 5.5 mmol/L.
+People with C-reactive protein above 10 mg/dL, followed at any later point by a diagnosis of steatohepatitis.
+Subjects with non-insulin-dependent diabetes who, within 6 weeks, had triglycerides above 200 mg/dL.
+Individuals whose occupation shifted to unemployed and who, within 20 weeks, received a diagnosis of impaired cognition.
+Cases where an echocardiogram showed left atrial diameter above 45 mm and, in the following 6 weeks, atrial ectopic rhythm was diagnosed.
+People whose most recent HbA1c result was over 8% and who were never prescribed metformin hydrochloride 500 MG.
+Individuals whose first recorded serum creatinine was below 1 mg/dL but whose most recent value exceeded 2 mg/dL.
+Subjects diagnosed with myocardial ischemia at least twice, whose last ejection fraction was below 40%.
+Individuals who had platelet counts under 100 ×10³/µL at least three times and also had albumin below 3 g/dL on at least one occasion.
+Cases where the first recorded occupation was teacher but the most recent status is unemployed.
+People who had blood glucose above 200 mg/dL at least five times and HbA1c below 6% at most once.
+Individuals prescribed atorvastatin 40 MG oral tablets at least 10 times whose last LDL cholesterol measurement remained above 160 mg/dL.
+Subjects whose first echocardiogram showed left-ventricular end-diastolic volume below 150 mL, but whose most recent measurement exceeded 200 mL.
+People with no prior history of steatohepatitis whose latest triglyceride level was above 250 mg/dL.
+Cases where hypertension was diagnosed, followed in the next 50 days by at least two echocardiograms showing ejection fraction below 45%.
+Individuals diagnosed with hypertensive disease or benign hypertensive heart disease, and who within the following 30 weeks had heart failure at least twice.
+People with hypertensive disease or atherosclerosis of the arteries, and who in the following 100 days developed heart failure.
+Cases where age is 70 or above, or smoking status is positive, followed at any time by a diagnosis of myocardial ischemia.
+Individuals with non-insulin-dependent diabetes who were later also diagnosed with dyslipidemias or hypercholesterolemia.
+People prescribed either at least two 500 MG metformin tablets per day, or at least three 80 MG sotalol tablets per day.
+Individuals whose serum creatinine value changed to 2.0 mg/dL.
+People whose LDL cholesterol shifted from 160 mg/dL.
+Cases where serum sodium dropped from 140 mmol/L to 125 mmol/L.
+Individuals whose platelet count changed to 90 ×10³/µL.
+People whose triglycerides decreased from 300 mg/dL to 180 mg/dL.

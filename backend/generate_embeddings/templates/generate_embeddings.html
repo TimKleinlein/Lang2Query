@@ -1,0 +1,26 @@
+<h1>
+    Add your schema here
+</h1>
+
+<button onclick="sendOntology()">
+    Post schema
+</button>
+
+<script>
+    function sendOntology() {
+        let schema = prompt('Input your schema here');
+        let embed_model = prompt('Input your preferred embedding model here') || 'all-MiniLM-L6-v2';
+
+        let token = '{{csrf_token}}';
+
+        let formData = new FormData();
+        formData.append('schema', schema);
+        formData.append('embed_model', embed_model);
+        formData.append('csrfmiddlewaretoken', token);
+
+        fetch('/generate_embeddings/', {
+            method: 'POST',
+            body: formData
+        });
+    }
+</script>

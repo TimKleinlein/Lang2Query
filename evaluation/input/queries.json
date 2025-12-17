@@ -1,0 +1,2056 @@
+[
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Age",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 60,
+        "at_least": 1,
+        "datatype": "Integer",
+        "scale": "years"
+      },
+      {
+        "ontology_id": "Gender",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": "Female",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "Male",
+          "Female",
+          "Diverse"
+        ]
+      }
+    ]
+  },
+  {
+    "ontology_id": "Diabetes Mellitus, Non-Insulin-Dependent",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "=",
+    "value": true,
+    "at_least": 1,
+    "datatype": "Boolean",
+    "scale": ""
+  },
+  {
+    "connecting_operator": "$or",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Smoker",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      },
+      {
+        "ontology_id": "Marital status",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": "Single",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "Married",
+          "Single",
+          "Widower"
+        ]
+      }
+    ]
+  },
+  {
+    "ontology_id": "Creatinine [Mass/volume] in Serum or Plasma",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "last",
+    "value_aggregation_method": "None",
+    "operator": ">",
+    "value": 1.5,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Cholesterol.in LDL:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": 100,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      },
+      {
+        "ontology_id": "Cholesterol:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": 40,
+        "at_most": 0,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Occupation",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": "Doctor",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "Teacher",
+          "Doctor",
+          "Lawyer",
+          "Unemployed"
+        ]
+      },
+      {
+        "ontology_id": "Education Attainment",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": "University",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "University",
+          "High School",
+          "College"
+        ]
+      }
+    ]
+  },
+  {
+    "ontology_id": "Ejection fraction:VFr:Pt:Heart.ventricle.left:Qn:US",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "last",
+    "value_aggregation_method": "None",
+    "operator": "<=",
+    "value": 45,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "%"
+  },
+  {
+    "ontology_id": "atorvastatin 20 MG Oral Tablet",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": ">=",
+    "value": 1,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "tablet/day"
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Albumin:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">=",
+        "value": 3.5,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "g/dL"
+      },
+      {
+        "ontology_id": "Fibrinogen:MCnc:Pt:Bld:Qn:Calculated",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "<=",
+        "value": 400,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$or",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Obesity",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      },
+      {
+        "ontology_id": "Steatohepatitis",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "ontology_id": "Glucose:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 2 weeks",
+    "value_aggregation_method": "average",
+    "operator": ">",
+    "value": 180,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "Hemoglobin A1c/Hemoglobin.total:MFr:Pt:Bld:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 6 weeks",
+    "value_aggregation_method": "average",
+    "operator": ">",
+    "value": 7.0,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "%"
+  },
+  {
+    "ontology_id": "Creatinine [Mass/volume] in Serum or Plasma",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 3 weeks",
+    "value_aggregation_method": "average",
+    "operator": ">",
+    "value": 1.3,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "Cholesterol.in LDL:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 100 days",
+    "value_aggregation_method": "average",
+    "operator": ">=",
+    "value": 160,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "Ejection fraction:VFr:Pt:Heart.ventricle.left:Qn:US",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 6 weeks",
+    "value_aggregation_method": "average",
+    "operator": "<",
+    "value": 40,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "%"
+  },
+  {
+    "ontology_id": "Intravascular systolic:Pres:Pt:Pulmonary artery:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 4 weeks",
+    "value_aggregation_method": "average",
+    "operator": ">",
+    "value": 40,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mmHg"
+  },
+  {
+    "ontology_id": "metformin hydrochloride 500 MG Oral Tablet",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 30 days",
+    "value_aggregation_method": "average",
+    "operator": ">",
+    "value": 2,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "tablet/day"
+  },
+  {
+    "ontology_id": "Platelets:NCnc:Pt:Bld:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 100 days",
+    "value_aggregation_method": "average",
+    "operator": "<",
+    "value": 100,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "x10³/µL"
+  },
+  {
+    "ontology_id": "Albumin:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 8 weeks",
+    "value_aggregation_method": "average",
+    "operator": "<",
+    "value": 3.0,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "g/dL"
+  },
+  {
+    "ontology_id": "Stroke volume:Vol:Pt:Heart.ventricle.left:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 1 week",
+    "value_aggregation_method": "average",
+    "operator": "<",
+    "value": 50,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mL"
+  },
+  {
+    "ontology_id": "Glucose:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 1 week at least 3 times",
+    "value_aggregation_method": "None",
+    "operator": ">",
+    "value": 200,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "Hemoglobin A1c/Hemoglobin.total:MFr:Pt:Bld:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 10 weeks at least 2 times",
+    "value_aggregation_method": "None",
+    "operator": ">",
+    "value": 7.0,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "%"
+  },
+  {
+    "ontology_id": "Creatinine [Mass/volume] in Serum or Plasma",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 6 weeks at least 2 times",
+    "value_aggregation_method": "None",
+    "operator": ">",
+    "value": 2.0,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "Platelets:NCnc:Pt:Bld:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 2 weeks at least 3 times",
+    "value_aggregation_method": "None",
+    "operator": "<",
+    "value": 100,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "x10³/µL"
+  },
+  {
+    "ontology_id": "Ejection fraction:VFr:Pt:Heart.ventricle.left:Qn:US",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 100 days at least 2 times",
+    "value_aggregation_method": "None",
+    "operator": "<",
+    "value": 35,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "%"
+  },
+  {
+    "ontology_id": "Hypercholesterolemia",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 5 weeks at least 4 times",
+    "value_aggregation_method": "None",
+    "operator": "=",
+    "value": true,
+    "at_least": 1,
+    "datatype": "Boolean",
+    "scale": ""
+  },
+  {
+    "ontology_id": "sotalol hydrochloride 80 MG Oral Tablet",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 3 weeks at least 5 times",
+    "value_aggregation_method": "None",
+    "operator": ">",
+    "value": 1,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "tablet/day"
+  },
+  {
+    "ontology_id": "C reactive protein:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 6 weeks at least 2 times",
+    "value_aggregation_method": "None",
+    "operator": ">",
+    "value": 10,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "Sodium:SCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 1 week at least 2 times",
+    "value_aggregation_method": "None",
+    "operator": "<",
+    "value": 130,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mmol/L"
+  },
+  {
+    "ontology_id": "Stroke volume:Vol:Pt:Heart.ventricle.left:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "within 2 weeks at least 2 times",
+    "value_aggregation_method": "None",
+    "operator": "<",
+    "value": 50,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mL"
+  },
+  {
+    "ontology_id": "Heart failure",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "=",
+    "value": true,
+    "at_least": 1,
+    "datatype": "Boolean",
+    "scale": ""
+  },
+  {
+    "ontology_id": "Steatohepatitis",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "=",
+    "value": true,
+    "at_most": 0,
+    "datatype": "Boolean",
+    "scale": ""
+  },
+  {
+    "ontology_id": "Glucose:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "exists",
+    "value": true,
+    "at_least": 10,
+    "datatype": "",
+    "scale": ""
+  },
+  {
+    "ontology_id": "Hemoglobin A1c/Hemoglobin.total:MFr:Pt:Bld:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "exists",
+    "value": true,
+    "at_most": 2,
+    "datatype": "",
+    "scale": ""
+  },
+  {
+    "ontology_id": "Ejection fraction:VFr:Pt:Heart.ventricle.left:Qn:US",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "exists",
+    "value": true,
+    "at_least": 1,
+    "datatype": "",
+    "scale": ""
+  },
+  {
+    "ontology_id": "Creatinine [Mass/volume] in Serum or Plasma",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "exists",
+    "value": true,
+    "at_most": 0,
+    "datatype": "",
+    "scale": ""
+  },
+  {
+    "ontology_id": "metformin hydrochloride 500 MG Oral Tablet",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": ">",
+    "value": 0,
+    "at_least": 5,
+    "datatype": "Float",
+    "scale": "tablet/day"
+  },
+  {
+    "ontology_id": "C reactive protein:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "exists",
+    "value": true,
+    "at_least": 1,
+    "datatype": "",
+    "scale": ""
+  },
+  {
+    "ontology_id": "Hypertensive disease",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "=",
+    "value": true,
+    "at_most": 0,
+    "datatype": "Boolean",
+    "scale": ""
+  },
+  {
+    "ontology_id": "Platelets:NCnc:Pt:Bld:Qn",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "exists",
+    "value": true,
+    "at_least": 21,
+    "datatype": "",
+    "scale": ""
+  },
+  {
+    "ontology_id": "Creatinine [Mass/volume] in Serum or Plasma",
+    "value_mode": "delta",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": ">",
+    "value": 0.5,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "Cholesterol.in LDL:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "delta",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "<=",
+    "value": -20,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "Marital status",
+    "value_mode": "delta",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "has_changed",
+    "value": true,
+    "at_least": 1,
+    "datatype": "String",
+    "scale": [
+      "Married",
+      "Single",
+      "Widower"
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Language spoken",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_from",
+        "value": "Italian",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "Italian",
+          "English",
+          "German"
+        ]
+      },
+      {
+        "ontology_id": "Language spoken",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_to",
+        "value": "English",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "Italian",
+          "English",
+          "German"
+        ]
+      }
+    ]
+  },
+  {
+    "ontology_id": "Smoker",
+    "value_mode": "delta",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "changed_from",
+    "value": true,
+    "at_least": 1,
+    "datatype": "Boolean",
+    "scale": ""
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "atorvastatin 40 MG Oral Tablet",
+        "value_mode": "delta 1 week",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 2,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "tablet/day"
+      },
+      {
+        "ontology_id": "atorvastatin 40 MG Oral Tablet",
+        "value_mode": "delta 1 week",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": -2,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "tablet/day"
+      }
+    ]
+  },
+  {
+    "ontology_id": "Hemoglobin:MCnc:Pt:Bld:Qn",
+    "value_mode": "delta",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "<=",
+    "value": -2.0,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "g/dL"
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "anytime after",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "metformin hydrochloride 500 MG Oral Tablet",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 0,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "tablet/day"
+      },
+      {
+        "ontology_id": "metformin hydrochloride 1000 MG Oral Tablet",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 0,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "tablet/day"
+      }
+    ]
+  },
+  {
+    "ontology_id": "Ejection fraction:VFr:Pt:Heart.ventricle.left:Qn:US",
+    "value_mode": "delta",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "<",
+    "value": -10,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "%"
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Occupation",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_from",
+        "value": "Unemployed",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "Teacher",
+          "Doctor",
+          "Lawyer",
+          "Unemployed"
+        ]
+      },
+      {
+        "ontology_id": "Occupation",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_to",
+        "value": "Teacher",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "Teacher",
+          "Doctor",
+          "Lawyer",
+          "Unemployed"
+        ]
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Creatinine [Mass/volume] in Serum or Plasma",
+        "value_mode": "delta 2 days",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 0.3,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      }
+    ]
+  },
+  {
+    "ontology_id": "Glucose:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "delta 1 week",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": ">=",
+    "value": 50,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "Hemoglobin:MCnc:Pt:Bld:Qn",
+    "value_mode": "delta 1 week",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "<=",
+    "value": -2.0,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "g/dL"
+  },
+  {
+    "ontology_id": "Ejection fraction:VFr:Pt:Heart.ventricle.left:Qn:US",
+    "value_mode": "delta 3 weeks",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "<",
+    "value": -5,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "%"
+  },
+  {
+    "ontology_id": "Platelets:NCnc:Pt:Bld:Qn",
+    "value_mode": "delta 7 days",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "<=",
+    "value": -30,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "x10³/µL"
+  },
+  {
+    "ontology_id": "ramipril 10 MG Oral Tablet",
+    "value_mode": "absolute",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": ">=",
+    "value": 2,
+    "at_least": 3,
+    "datatype": "Float",
+    "scale": "tablet/day"
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "in the following 10 weeks",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Fatty Liver, Alcoholic",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      },
+      {
+        "ontology_id": "Smoker",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_to",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "ontology_id": "Sodium:SCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "delta 24 hours",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "<=",
+    "value": -5,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mmol/L"
+  },
+  {
+    "ontology_id": "Cholesterol.in LDL:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "delta 6 weeks",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": ">=",
+    "value": 30,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "End-diastolic volume:Vol:Pt:Heart.ventricle.left:Qn:US",
+    "value_mode": "delta 1 week",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": ">=",
+    "value": 20,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mL"
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "in the following 2 weeks",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Glucose:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 180,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      },
+      {
+        "ontology_id": "Hemoglobin A1c/Hemoglobin.total:MFr:Pt:Bld:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 7.0,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "%"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "anytime after",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Hypertensive disease",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      },
+      {
+        "ontology_id": "Ejection fraction:VFr:Pt:Heart.ventricle.left:Qn:US",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": 40,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "%"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "same time",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Creatinine [Mass/volume] in Serum or Plasma",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 2.0,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      },
+      {
+        "ontology_id": "Albumin:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": 3.5,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "g/dL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "in the following 3 weeks",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "atorvastatin 20 MG Oral Tablet",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": 1,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "tablet/day"
+      },
+      {
+        "ontology_id": "Cholesterol.in LDL:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 160,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "same time",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Obesity",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      },
+      {
+        "ontology_id": "Glucose:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 126,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "in the following 20 weeks",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "ramipril 10 MG Oral Tablet",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_to",
+        "value": 2,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "tablet/day"
+      },
+      {
+        "ontology_id": "Potassium:SCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 5.5,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mmol/L"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "anytime after",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "C reactive protein:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 10,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      },
+      {
+        "ontology_id": "Steatohepatitis",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "in the following 6 weeks",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Diabetes Mellitus, Non-Insulin-Dependent",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      },
+      {
+        "ontology_id": "Triglyceride [Mass/volume] in Serum or Plasma",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 200,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "in the following 20 weeks",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Occupation",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_to",
+        "value": "Unemployed",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "Teacher",
+          "Doctor",
+          "Lawyer",
+          "Unemployed"
+        ]
+      },
+      {
+        "ontology_id": "Impaired cognition",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "in the following 6 weeks",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Diameter.anterior-posterior.systole:Len:Pt:Heart.atrium.left:Qn:US.2D",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 45,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mm"
+      },
+      {
+        "ontology_id": "Ectopic rhythm",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Hemoglobin A1c/Hemoglobin.total:MFr:Pt:Bld:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 8.0,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "%"
+      },
+      {
+        "ontology_id": "metformin hydrochloride 500 MG Oral Tablet",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 0,
+        "at_most": 0,
+        "datatype": "Float",
+        "scale": "tablet/day"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Creatinine [Mass/volume] in Serum or Plasma",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "first",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": 1.0,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      },
+      {
+        "ontology_id": "Creatinine [Mass/volume] in Serum or Plasma",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 2.0,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Myocardial Ischemia",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 2,
+        "datatype": "Boolean",
+        "scale": ""
+      },
+      {
+        "ontology_id": "Ejection fraction:VFr:Pt:Heart.ventricle.left:Qn:US",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": 40,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "%"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Platelets:NCnc:Pt:Bld:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": 100,
+        "at_least": 3,
+        "datatype": "Float",
+        "scale": "x10³/µL"
+      },
+      {
+        "ontology_id": "Albumin:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": 3.0,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "g/dL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Occupation",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "first",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": "Teacher",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "Teacher",
+          "Doctor",
+          "Lawyer",
+          "Unemployed"
+        ]
+      },
+      {
+        "ontology_id": "Occupation",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": "Unemployed",
+        "at_least": 1,
+        "datatype": "String",
+        "scale": [
+          "Teacher",
+          "Doctor",
+          "Lawyer",
+          "Unemployed"
+        ]
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Glucose:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 200,
+        "at_least": 5,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      },
+      {
+        "ontology_id": "Hemoglobin A1c/Hemoglobin.total:MFr:Pt:Bld:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": 6.0,
+        "at_most": 1,
+        "datatype": "Float",
+        "scale": "%"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "atorvastatin 40 MG Oral Tablet",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "exists",
+        "value": true,
+        "at_least": 10,
+        "datatype": "",
+        "scale": ""
+      },
+      {
+        "ontology_id": "Cholesterol.in LDL:MCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 160,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "End-diastolic volume:Vol:Pt:Heart.ventricle.left:Qn:US",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "first",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": 150,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mL"
+      },
+      {
+        "ontology_id": "End-diastolic volume:Vol:Pt:Heart.ventricle.left:Qn:US",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 200,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "Steatohepatitis",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_most": 0,
+        "datatype": "Boolean",
+        "scale": ""
+      },
+      {
+        "ontology_id": "Triglyceride [Mass/volume] in Serum or Plasma",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "last",
+        "value_aggregation_method": "None",
+        "operator": ">",
+        "value": 250,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "in the following 50 days",
+        "at_least": 2
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Hypertensive disease",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      },
+      {
+        "ontology_id": "Ejection fraction:VFr:Pt:Heart.ventricle.left:Qn:US",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "<",
+        "value": 45,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "%"
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "in the following 30 weeks",
+        "at_least": 2
+      }
+    ],
+    "conditions": [
+      {
+        "connecting_operator": "$or",
+        "temporal_relations": [],
+        "conditions": [
+          {
+            "ontology_id": "Hypertensive disease",
+            "value_mode": "absolute",
+            "time_filter": "anytime",
+            "time_aggregation_method": "None",
+            "value_aggregation_method": "None",
+            "operator": "=",
+            "value": true,
+            "at_least": 1,
+            "datatype": "Boolean",
+            "scale": ""
+          },
+          {
+            "ontology_id": "Benign hypertensive heart disease",
+            "value_mode": "absolute",
+            "time_filter": "anytime",
+            "time_aggregation_method": "None",
+            "value_aggregation_method": "None",
+            "operator": "=",
+            "value": true,
+            "at_least": 1,
+            "datatype": "Boolean",
+            "scale": ""
+          }
+        ]
+      },
+      {
+        "ontology_id": "Heart failure",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$or",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "connecting_operator": "$and",
+        "temporal_relations": [
+          {
+            "source_condition": 0,
+            "target_condition": 1,
+            "relationship": "in the following 100 days",
+            "at_least": 1
+          }
+        ],
+        "conditions": [
+          {
+            "ontology_id": "Hypertensive disease",
+            "value_mode": "absolute",
+            "time_filter": "anytime",
+            "time_aggregation_method": "None",
+            "value_aggregation_method": "None",
+            "operator": "=",
+            "value": true,
+            "at_least": 1,
+            "datatype": "Boolean",
+            "scale": ""
+          },
+          {
+            "ontology_id": "Heart failure",
+            "value_mode": "absolute",
+            "time_filter": "anytime",
+            "time_aggregation_method": "None",
+            "value_aggregation_method": "None",
+            "operator": "=",
+            "value": true,
+            "at_least": 1,
+            "datatype": "Boolean",
+            "scale": ""
+          }
+        ]
+      },
+      {
+        "connecting_operator": "$and",
+        "temporal_relations": [
+          {
+            "source_condition": 0,
+            "target_condition": 1,
+            "relationship": "in the following 100 days",
+            "at_least": 1
+          }
+        ],
+        "conditions": [
+          {
+            "ontology_id": "Atherosclerosis of artery",
+            "value_mode": "absolute",
+            "time_filter": "anytime",
+            "time_aggregation_method": "None",
+            "value_aggregation_method": "None",
+            "operator": "=",
+            "value": true,
+            "at_least": 1,
+            "datatype": "Boolean",
+            "scale": ""
+          },
+          {
+            "ontology_id": "Heart failure",
+            "value_mode": "absolute",
+            "time_filter": "anytime",
+            "time_aggregation_method": "None",
+            "value_aggregation_method": "None",
+            "operator": "=",
+            "value": true,
+            "at_least": 1,
+            "datatype": "Boolean",
+            "scale": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "anytime after",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "connecting_operator": "$or",
+        "temporal_relations": [],
+        "conditions": [
+          {
+            "ontology_id": "Age",
+            "value_mode": "absolute",
+            "time_filter": "anytime",
+            "time_aggregation_method": "last",
+            "value_aggregation_method": "None",
+            "operator": ">=",
+            "value": 70,
+            "at_least": 1,
+            "datatype": "Integer",
+            "scale": "years"
+          },
+          {
+            "ontology_id": "Smoker",
+            "value_mode": "absolute",
+            "time_filter": "anytime",
+            "time_aggregation_method": "last",
+            "value_aggregation_method": "None",
+            "operator": "=",
+            "value": true,
+            "at_least": 1,
+            "datatype": "Boolean",
+            "scale": ""
+          }
+        ]
+      },
+      {
+        "ontology_id": "Myocardial Ischemia",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "anytime after",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Diabetes Mellitus, Non-Insulin-Dependent",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "=",
+        "value": true,
+        "at_least": 1,
+        "datatype": "Boolean",
+        "scale": ""
+      },
+      {
+        "connecting_operator": "$or",
+        "temporal_relations": [],
+        "conditions": [
+          {
+            "ontology_id": "Dyslipidemias",
+            "value_mode": "absolute",
+            "time_filter": "anytime",
+            "time_aggregation_method": "None",
+            "value_aggregation_method": "None",
+            "operator": "=",
+            "value": true,
+            "at_least": 1,
+            "datatype": "Boolean",
+            "scale": ""
+          },
+          {
+            "ontology_id": "Hypercholesterolemia",
+            "value_mode": "absolute",
+            "time_filter": "anytime",
+            "time_aggregation_method": "None",
+            "value_aggregation_method": "None",
+            "operator": "=",
+            "value": true,
+            "at_least": 1,
+            "datatype": "Boolean",
+            "scale": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "connecting_operator": "$or",
+    "temporal_relations": [],
+    "conditions": [
+      {
+        "ontology_id": "metformin hydrochloride 500 MG Oral Tablet",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">=",
+        "value": 2,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "tablet/day"
+      },
+      {
+        "ontology_id": "sotalol hydrochloride 80 MG Oral Tablet",
+        "value_mode": "absolute",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": ">=",
+        "value": 3,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "tablet/day"
+      }
+    ]
+  },
+  {
+    "ontology_id": "Creatinine [Mass/volume] in Serum or Plasma",
+    "value_mode": "delta",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "changed_to",
+    "value": 2.0,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "ontology_id": "Cholesterol.in LDL:MCnc:Pt:Ser/Plas:Qn",
+    "value_mode": "delta",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "changed_from",
+    "value": 160,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "mg/dL"
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "same time",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Sodium:SCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_from",
+        "value": 140,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mmol/L"
+      },
+      {
+        "ontology_id": "Sodium:SCnc:Pt:Ser/Plas:Qn",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_to",
+        "value": 125,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mmol/L"
+      }
+    ]
+  },
+  {
+    "ontology_id": "Platelets:NCnc:Pt:Bld:Qn",
+    "value_mode": "delta",
+    "time_filter": "anytime",
+    "time_aggregation_method": "None",
+    "value_aggregation_method": "None",
+    "operator": "changed_to",
+    "value": 90,
+    "at_least": 1,
+    "datatype": "Float",
+    "scale": "x10³/µL"
+  },
+  {
+    "connecting_operator": "$and",
+    "temporal_relations": [
+      {
+        "source_condition": 0,
+        "target_condition": 1,
+        "relationship": "same time",
+        "at_least": 1
+      }
+    ],
+    "conditions": [
+      {
+        "ontology_id": "Triglyceride [Mass/volume] in Serum or Plasma",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_from",
+        "value": 300,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      },
+      {
+        "ontology_id": "Triglyceride [Mass/volume] in Serum or Plasma",
+        "value_mode": "delta",
+        "time_filter": "anytime",
+        "time_aggregation_method": "None",
+        "value_aggregation_method": "None",
+        "operator": "changed_to",
+        "value": 180,
+        "at_least": 1,
+        "datatype": "Float",
+        "scale": "mg/dL"
+      }
+    ]
+  }
+]

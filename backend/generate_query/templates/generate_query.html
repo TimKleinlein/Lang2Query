@@ -1,0 +1,28 @@
+<h1>
+    Generate Query Here
+</h1>
+
+<button onclick="sendQuestion()">
+    Click here to input your question.
+</button>
+
+<script>
+    function sendQuestion() {
+        let question = prompt('Input your question here');
+        let keyword_extraction_model = prompt('Input your preferred keyword extraction model here') || 'llama3.3:70b';
+        let query_creation_model = prompt('Input your preferred query creation model here') || 'llama3.3:70b';
+
+        let token = '{{csrf_token}}';
+
+        let formData = new FormData();
+        formData.append('question', question);
+        formData.append('keyword_extraction_model', keyword_extraction_model);
+        formData.append('query_creation_model', query_creation_model);
+        formData.append('csrfmiddlewaretoken', token);
+
+        fetch('/generate_query/', {
+            method: 'POST',
+            body: formData
+        });
+    }
+</script>

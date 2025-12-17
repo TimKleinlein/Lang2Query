@@ -1,0 +1,21 @@
+<h2>Generate Query</h2>
+
+<textarea
+  [(ngModel)]="questionInput"
+  rows="6"
+  cols="60"
+  placeholder="Insert your query in natural language here."
+></textarea>
+
+<br /><br />
+<button (click)="sendQuestion()">Send</button>
+
+@if(message !== ""){
+<p> {{ message }}</p>
+}
+
+@if(query !== '') {
+  <h3>Generated Query:</h3>
+  <pre>{{ queryDisplay }}</pre>
+  <button (click)="controlQuery()">Control Query</button>
+}

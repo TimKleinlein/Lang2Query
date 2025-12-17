@@ -1,0 +1,31 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: .
+      target: backend
+    container_name: lang2query-backend
+    environment:
+      # Override these with real values when running
+      API_TOKEN: "xxx"
+      API_URL: "https://your-llm-endpoint.example.com"
+    volumes:
+      # Mount local SapBERT model into container
+      - ./backend/var/models/sapbert_model:/app/backend/var/models/sapbert_model
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: .
+      target: frontend
+    container_name: lang2query-frontend
+    depends_on:
+      - backend
+    ports:
+      - "4200:4200"
+    # If your Angular app needs a URL to the backend at build/runtime,
+    # you can pass it via env and read it in your frontend config:
+    environment:
+      BACKEND_URL: "http://backend:8000"

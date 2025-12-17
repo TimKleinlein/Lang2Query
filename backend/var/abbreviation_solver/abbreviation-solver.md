@@ -1,0 +1,1 @@
+Instructions: If the following text contains an abbreviation write it out and return it with the rest of the text as a Python list. If it does not contain an abbreviation return a synonym to the text as a Python list. Only output the one created Python list! Do not output any other text except the Python list!

@@ -1,0 +1,18 @@
+<h2>Generate Embedding</h2>
+
+<input
+  type="file"
+  accept=".csv,text/csv"
+  (change)="onFileSelected($event)"
+/>
+
+<br /><br />
+<button [disabled]="!selectedFile" (click)="upload()">Send</button>
+
+@if(uploadProgress !== null){
+  <p>Uploading: {{ uploadProgress }}%</p>
+}
+
+@if(message !== ""){
+  <p>{{ message }}</p>
+}

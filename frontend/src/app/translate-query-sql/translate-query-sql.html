@@ -1,0 +1,7 @@
+<h2>Translated SQL Query</h2>
+
+@if(loading){<p>Translating query...</p>}
+@if(error !== ''){<p style="color: red;">{{ error }}</p>}
+@if(sqlQuery !== ''){<pre>{{ sqlQuery }}</pre>}
+
+<button (click)="backToControlQuery()">Back</button>

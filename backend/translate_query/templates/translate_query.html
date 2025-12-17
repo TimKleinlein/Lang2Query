@@ -1,0 +1,24 @@
+<h1>
+    Generate Query Here
+</h1>
+
+<button onclick="translateQuery()">
+    Click here to translate your query to SQL.
+</button>
+
+<script>
+    function translateQuery() {
+        let query = prompt('Input your query in the query format here');
+
+        let token = '{{csrf_token}}';
+
+        let formData = new FormData();
+        formData.append('query', query);
+        formData.append('csrfmiddlewaretoken', token);
+
+        fetch('/translate_query/', {
+            method: 'POST',
+            body: formData
+        });
+    }
+</script>

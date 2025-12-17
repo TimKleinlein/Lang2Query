@@ -1,0 +1,29 @@
+<h1>Welcome to Lang2Query</h1>
+
+<p>
+  Lang2Query is a tool to help you transform natural language questions into structured, SQL-ready queries using your own domain ontologies.
+</p>
+
+<h2>How it works:</h2>
+<ol>
+  <li>
+    <strong>Step 1: </strong>
+    <button (click)="goToGenerateEmbedding()"> Upload Ontologies</button> – Define and upload the domain-specific ontology nodes with their datatype and descriptions.
+  </li>
+  <li>
+    <strong>Step 2: </strong>
+    <button (click)="goToGenerateQuery()"> Generate Query</button> – Ask your question in natural language, and let Lang2Query create an intermediate query format.
+  </li>
+  <li>
+    <strong>Step 3: </strong>
+    <button (click)="goToControlQuery()"> Control Query</button> – Inspect and adjust the generated query structure.
+  </li>
+  <li>
+    <strong>Step 4: </strong>
+    <button (click)="goToTranslateSQL()"> Translate to SQL</button> – Translate the finalized query into an SQL statement.
+  </li>
+</ol>
+
+<p>
+  Use the navigation bar or the links above to begin.
+</p>

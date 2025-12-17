@@ -1,0 +1,344 @@
+.row {
+    flex: 1;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+.row2 {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+
+}
+
+.box {
+    flex: 1;
+    border: 1px solid black;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* center the AND and row horizontally */
+    justify-content: flex-start;
+    border: 1px solid blue;
+    /* optional visual aid */
+    gap: 8px;
+    width: 100%;
+}
+
+.connecting-operator {
+    margin: 8px 0;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 2px solid #333;
+    background-color: #f0f0f0;
+    cursor: pointer;
+    width: auto;
+    min-width: 120px;
+}
+
+
+
+.highlight-section {
+    background-color: #e0f0ff;
+    /* light blue */
+    padding: 8px;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.within-params {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    /* allows wrap if screen is small */
+    gap: 6px;
+}
+
+.input-with-label {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.inline-selects {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.secondary-select {
+    opacity: 0.6;
+    font-size: 0.9em;
+    color: #666;
+}
+
+
+.arrow-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.arrow-input-group {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.arrow-inline-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.arrow-selector {
+    font-size: 12px;
+    padding: 2px 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.arrow-duration-inputs {
+    display: flex;
+    gap: 4px;
+}
+
+.duration-unit {
+    position: relative;
+    display: inline-block;
+}
+
+.duration-field {
+    width: 40px;
+    font-size: 12px;
+    padding: 2px 4px;
+    padding-right: 14px;
+    /* space for the label */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.duration-label {
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 11px;
+    color: #666;
+    pointer-events: none;
+}
+
+
+
+
+.operator-and-add-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+
+}
+
+.box-padding {
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.zoom-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.zoom-modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.close-button {
+    float: right;
+    font-size: 1.2rem;
+}
+
+.dimmed {
+    opacity: 0.4;
+}
+
+.collapsed-highlight {
+    background-color: #e0f0ff;
+    /* light blue like highlight-section */
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 1rem;
+    line-height: 1.4;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.question-button {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #acd2f7;
+    /* Match your other buttons */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-left: 6px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease;
+}
+
+.question-button:hover {
+    background-color: #0056b3;
+    /* Match hover effect */
+}
+
+.info-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* dim background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    /* ensure it's above other content */
+}
+
+.info-modal {
+    background: white;
+    border-radius: 8px;
+    padding: 24px;
+    width: 400px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    position: relative;
+    font-size: 0.95rem;
+}
+
+.modal-close-button {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Scale button styled as informational (slightly smaller than selects) */
+.scale-pill {
+    background: #f5f5f5;
+    /* light grey background */
+    color: #666;
+    /* muted text color */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    /* slight rounding */
+    padding: 2px 6px;
+    /* reduced padding for a smaller footprint */
+    font-size: 0.8rem;
+    /* slightly smaller text */
+    font-weight: 400;
+    /* regular weight */
+    line-height: normal;
+    margin-left: 6px;
+
+    cursor: default;
+    /* indicates informational only */
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    pointer-events: auto;
+    /* still clickable to show scale */
+    height: 26px;
+    /* smaller than selects (typically ~32px) */
+    transition: background 0.2s ease;
+    box-sizing: border-box;
+}
+
+.scale-pill:hover {
+    background: #e6e6e6;
+    /* subtle hover effect */
+}
+
+.scale-pill .icon {
+    font-size: 12px;
+    opacity: 0.7;
+    line-height: 1;
+}
+
+/* Scale popover */
+.scale-popover {
+    display: inline-block;
+    margin-left: 6px;
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 6px 8px;
+    max-width: 260px;
+    font-size: 0.8rem;
+    /* slightly smaller popover font */
+}
+
+.scale-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.scale-tag {
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 1px 6px;
+    font-size: 11px;
+}
+
+.muted {
+    color: #777;
+    font-size: 0.8rem;
+}

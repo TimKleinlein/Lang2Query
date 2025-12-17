@@ -1,0 +1,504 @@
+@if (isSubquery()) {
+    <div class="box" #boxContainer [style.width.px]="size">
+      <button (click)="addSubqueryBox()" class="add-subquery-box-button">
+        + Add
+      </button>
+      <button (click)="requestDelete()" class="delete-subquery-button">
+        ✕ Remove
+      </button>
+      <button (click)="openZoom()" class="zoom-button">🔍 {{ index }}</button>
+      <div [hidden]="isOverflowing">
+        <div class="highlight-section">
+          <p>Patients who</p>
+          <!-- Time Filter -->
+          <div class="time-filter">
+            <label [ngClass]="{ dimmed: !beforeDateDisplay }">
+              <select
+                [(ngModel)]="beforeDateDisplay"
+                (ngModelChange)="onChangeDateDisplayBefore()"
+              >
+                <option value=""></option>
+                <option value="before">before</option>
+              </select>
+            </label>
+    
+            <input
+              [ngClass]="{ dimmed: !beforeDate }"
+              [(ngModel)]="beforeDate"
+              (ngModelChange)="onChangeDateBefore()"
+            />
+    
+            <label [ngClass]="{ dimmed: !afterDateDisplay }">
+              <select
+                [(ngModel)]="afterDateDisplay"
+                (ngModelChange)="onChangeDateDisplayAfter()"
+              >
+                <option value=""></option>
+                <option value="after">after</option>
+              </select>
+            </label>
+    
+            <input
+              [ngClass]="{ dimmed: !afterDate }"
+              [(ngModel)]="afterDate"
+              (ngModelChange)="onChangeDateAfter()"
+            />
+          </div>
+    
+          <!-- At Least / At Most -->
+          <div class="at-least-at-most">
+            <label [ngClass]="{ dimmed: !atLeastDisplay }">
+              <select
+                [(ngModel)]="atLeastDisplay"
+                (ngModelChange)="onChangeAtLeastDisplay()"
+              >
+                <option value=""></option>
+                <option value="at least">at least</option>
+              </select>
+            </label>
+    
+            <input
+              [ngClass]="{ dimmed: !atLeast }"
+              [(ngModel)]="atLeast"
+              type="number"
+              (ngModelChange)="onChangeAtLeast()"
+              style="width: 40px"
+            />
+    
+            <label [ngClass]="{ dimmed: !atMostDisplay }">
+              <select
+                [(ngModel)]="atMostDisplay"
+                (ngModelChange)="onChangeAtMostDisplay()"
+              >
+                <option value=""></option>
+                <option value="at most">at most</option>
+              </select>
+            </label>
+    
+            <input
+              [ngClass]="{ dimmed: !atMost }"
+              [(ngModel)]="atMost"
+              type="number"
+              (ngModelChange)="onChangeAtMost()"
+              style="width: 40px"
+            />
+            <span class="suffix">x</span>
+          </div>
+    
+          <!-- Time Aggregation -->
+          <div class="time-aggregation-row">
+            <select
+              [ngClass]="{ dimmed: !timeAggregationDisplay }"
+              [(ngModel)]="timeAggregationDisplay"
+              (ngModelChange)="onChangeTimeAggregationDisplay()"
+            >
+              <option value=""></option>
+              <option value="first">in their first observation</option>
+              <option value="last">in their last observation</option>
+              <option value="within">within</option>
+            </select>
+    
+            @if (timeAggregationDisplay == 'within') {
+            <div class="duration-unit">
+              <input
+                [(ngModel)]="withinWeeks"
+                type="number"
+                (ngModelChange)="onChangeTimeAggregationDisplay()"
+                placeholder="w"
+                class="duration-field"
+                style="width: 40px"
+              />
+              <span class="duration-label">w</span>
+            </div>
+    
+            <div class="duration-unit">
+              <input
+                [(ngModel)]="withinDays"
+                type="number"
+                (ngModelChange)="onChangeTimeAggregationDisplay()"
+                placeholder="d"
+                class="duration-field"
+                style="width: 40px"
+              />
+              <span class="duration-label">d</span>
+            </div>
+    
+            <label>
+              <select
+                [(ngModel)]="withinAtLeastDisplay"
+                (ngModelChange)="onChangeTimeAggregationDisplay()"
+              >
+                <option value=""></option>
+                <option value="at least">at least</option>
+              </select>
+            </label>
+    
+            <input
+              [(ngModel)]="withinAtLeast"
+              (ngModelChange)="onChangeTimeAggregationDisplay()"
+              type="number"
+              placeholder="times"
+              style="width: 40px"
+            />
+    
+            <label>
+              <select
+                [(ngModel)]="withinAtMostDisplay"
+                (ngModelChange)="onChangeTimeAggregationDisplay()"
+              >
+                <option value=""></option>
+                <option value="at most">at most</option>
+              </select>
+            </label>
+    
+            <input
+              [(ngModel)]="withinAtMost"
+              type="number"
+              (ngModelChange)="onChangeTimeAggregationDisplay()"
+              placeholder="times"
+              style="width: 40px"
+            />
+            }
+          </div>
+        </div>
+    
+        <div class="box-padding">
+          <!-- Value Aggregation Method -->
+          <div class="input-with-label">
+            <span>had</span>
+            <select
+              [ngClass]="{ dimmed: query.value_aggregation_method === 'None' }"
+              [(ngModel)]="query.value_aggregation_method"
+            >
+              <option value="None"></option>
+              <option value="average">an average</option>
+            </select>
+          </div>
+    
+          <!-- OntologyId (and Datatype)-->
+          <div class="inline-selects">
+            <select [(ngModel)]="query.ontology_id" style="width: 100px" (ngModelChange)="onOntologyChanged()">
+              @for (opt of ontologyIdOptions; track opt) {
+              <option [value]="opt">{{ opt }}</option>
+              }
+            </select>
+    
+            <select [(ngModel)]="query.datatype" class="secondary-select">
+              @for (opt of datatypeOptions; track opt) {
+              <option [value]="opt">{{ opt }}</option>
+              }
+            </select>
+
+          <button type="button"
+          class="scale-pill"
+          (click)="toggleScale()"
+          title="Show scale for the selected ontology">
+          Scale
+        </button>
+
+        <!-- Popover with the scale -->
+        @if (showScale) {
+          <div class="scale-popover" [hidden]="!showScale">
+  <!-- Show allowed_values if they exist -->
+  @if (selectedScale && selectedScale.allowed_values && selectedScale.allowed_values.length > 0) {
+    <div class="scale-row">
+      <span class="scale-tag" 
+            *ngFor="let v of selectedScale.allowed_values">{{ v }}</span>
+    </div>
+  }
+  @else if (selectedScale && selectedScale.unit) {
+    <div class="scale-row muted">Unit: {{ selectedScale.unit }}</div>
+  }
+  @else {
+    <div class="scale-row muted">No scale found.</div>
+  }
+</div>
+
+        }
+
+
+          </div>
+    
+          <!-- Value Mode -->
+    
+          @if (valueModeDisplay == 'delta') {
+          <div class="duration-unit">
+            <input
+              [(ngModel)]="valueModeWeeks"
+              type="number"
+              (ngModelChange)="onChangeValueModeDisplay()"
+              placeholder="w"
+              class="duration-field"
+              style="width: 40px"
+            />
+            <span class="duration-label">w</span>
+          </div>
+    
+          <div class="duration-unit">
+            <input
+              [(ngModel)]="valueModeDays"
+              type="number"
+              (ngModelChange)="onChangeValueModeDisplay()"
+              placeholder="d"
+              class="duration-field"
+              style="width: 40px"
+            />
+            <span class="duration-label">d</span>
+          </div>
+          }
+    
+          <select
+            [(ngModel)]="valueModeDisplay"
+            [ngClass]="{ dimmed: valueModeDisplay !== 'delta' }"
+            (ngModelChange)="onChangeValueModeDisplay()"
+          >
+            <option value="absolute"></option>
+            <option value="delta">change</option>
+          </select>
+    
+          <!--Operator-->
+          <select [(ngModel)]="query.operator">
+            @for (opt of operatorOptions; track opt){
+            <option [value]="opt">{{ opt }}</option>
+            }
+          </select>
+    
+          <!--Value-->
+          @if (query.operator == 'exists' || query.operator == 'has_changed' ||
+          query.datatype == 'Boolean'){
+          <select [(ngModel)]="query.value">
+            <option value="true">True</option>
+            <option value="false">False</option>
+          </select>
+          } @else if (query.datatype == 'Float' || query.datatype == 'Integer'){
+          <input [(ngModel)]="query.value" type="number" style="width: 40px" />
+          } @else if (query.datatype == 'String'){
+          <input [(ngModel)]="query.value" />
+          }
+        </div>
+      </div>
+      <div [hidden]="!isOverflowing" class="collapsed-view">
+        <div [hidden]="!isOverflowing" class="collapsed-highlight">
+          <p><strong>Ontology:</strong> {{ query.ontologyID || "—" }}</p>
+          <p><strong>Operator:</strong> {{ query.operator || "—" }}</p>
+          <p>
+            <strong>Value:</strong>
+            @if (query.operator === 'exists' || query.operator === 'has_changed') {
+            {{ query.value === "true" ? "True" : "False" }}
+            } @else {
+            {{ query.value || "—" }}
+            }
+          </p>
+        </div>
+      </div>
+    </div>
+    } @else {
+    <div class="column">
+      <div class="operator-and-add-button">
+        <select
+          class="connecting-operator"
+          [(ngModel)]="connectingOperatorDisplay"
+          (ngModelChange)="onChangeConnectingOperatorDisplay()"
+        >
+          <option value="AND">AND</option>
+          <option value="OR">OR</option>
+        </select>
+    
+        <button (click)="addSubqueryRow()" class="add-subquery-row-button">
+          + Add
+        </button>
+    
+        <!-- + TR Button -->
+        <button
+          (click)="toggleTRInput('add')"
+          class="add-subquery-row-button"
+          title="Add a temporal relation between subqueries"
+        >
+          + TR
+        </button>
+    
+        <!-- - TR Button -->
+        <button
+          (click)="toggleTRInput('remove')"
+          class="add-subquery-row-button"
+          title="Remove an existing temporal relation between subqueries"
+        >
+          - TR
+        </button>
+    
+        <!-- Shared inputs for both add/remove modes of temporal relation -->
+        @if (showTRInput) {
+        <div class="tr-inputs">
+          <input
+            type="number"
+            [(ngModel)]="tempSourceIndex"
+            placeholder="Source index"
+            class="index-input"
+            style="width: 40px"
+          />
+          <input
+            type="number"
+            [(ngModel)]="tempTargetIndex"
+            placeholder="Target index"
+            class="index-input"
+            style="width: 40px"
+          />
+    
+          @if (trMode === 'add') {
+          <button
+            (click)="confirmAddTemporalRelation()"
+            class="confirm-tr-button"
+            [disabled]="tempSourceIndex === null || tempTargetIndex === null"
+          >
+            + Add Relation
+          </button>
+          } @else if (trMode === 'remove') {
+          <button
+            (click)="confirmRemoveTemporalRelation()"
+            class="confirm-tr-button"
+            [disabled]="tempSourceIndex === null || tempTargetIndex === null"
+          >
+            − Remove Relation
+          </button>
+          }
+        </div>
+        }
+        <!-- Static info button -->
+        <button class="question-button" (click)="showInfo = true" title="Help">
+          ?
+        </button>
+    
+        <!-- Modal -->
+        @if(showInfo){
+        <div class="info-modal-overlay">
+          <div class="info-modal">
+            <button class="modal-close-button" (click)="showInfo = false">✕</button>
+            <h3>Condition Group Actions</h3>
+            <ul>
+              <li><strong>+ Add</strong>: Adds a new condition to the group.</li>
+              <li>
+                <strong>+ TR</strong>: Defines a temporal relation (e.g., condition
+                1 happens after condition 2).
+              </li>
+              <li>
+                <strong>- TR</strong>: Removes an existing temporal relation between
+                two conditions.
+              </li>
+            </ul>
+          </div>
+        </div>
+        }
+      </div>
+      <div class="row">
+        @for (sq of query.conditions; track sq) {
+    
+        <app-query
+          #arrowbox
+          class="row2"
+          [query]="sq"
+          [size]="rectSize"
+          [index]="$index + 1"
+          (delete)="removeSubquery($index)"
+          (replace)="replaceSubquery($index, $event)"
+        ></app-query>
+        }
+      </div>
+    
+      <svg #arrowCanvas class="arrow-canvas">
+        @for (tr of temporalPaths; track tr){
+        <path
+          [attr.d]="tr.d"
+          stroke="black"
+          stroke-width="2"
+          fill="none"
+          marker-end="url(#arrowhead)"
+        />
+        }
+      </svg>
+      @for (tr of temporalPaths; track tr) {
+      <div
+        class="arrow-input-group"
+        [style.left.px]="tr.labelX"
+        [style.top.px]="tr.labelY"
+      >
+        <div class="arrow-inline-wrapper">
+          <select
+            class="arrow-selector"
+            [ngModel]="getBaseRelationship(tr.relationship)"
+            (ngModelChange)="onBaseRelationshipChange(tr, $event)"
+          >
+            <option value="within">within</option>
+            <option value="in the following">in the following</option>
+            <option value="anytime after">anytime after</option>
+            <option value="same time">same time</option>
+            <option value="same visit">same visit</option>
+          </select>
+    
+          @if (tr.relationship.startsWith('within') ||
+          tr.relationship.startsWith('in the following')) {
+          <div class="arrow-duration-inputs">
+            <div class="duration-unit">
+              <input
+                type="number"
+                min="0"
+                [(ngModel)]="tr.weeks"
+                (ngModelChange)="onDurationChange(tr)"
+                placeholder="w"
+                class="duration-field"
+                style="width: 40px"
+              />
+              <span class="duration-label">w</span>
+            </div>
+    
+            <div class="duration-unit">
+              <input
+                type="number"
+                min="0"
+                [(ngModel)]="tr.days"
+                (ngModelChange)="onDurationChange(tr)"
+                placeholder="d"
+                class="duration-field"
+                style="width: 40px"
+              />
+              <span class="duration-label">d</span>
+            </div>
+          </div>
+          }
+    
+          <!--Add at least at most here-->
+          <input
+            [(ngModel)]="tr.at_least"
+            (ngModelChange)="updateQueryTemporalRelation(tr)"
+            type="number"
+            placeholder="at least"
+            style="width: 60px"
+          />
+          <input
+            [(ngModel)]="tr.at_most"
+            (ngModelChange)="updateQueryTemporalRelation(tr)"
+            type="number"
+            placeholder="at most"
+            style="width: 60px"
+          />
+        </div>
+      </div>
+      }
+    </div>
+    }
+    
+    <!--Zoom Modal-->
+    @if(zoomedQuery){
+    <div class="zoom-modal">
+      <div class="zoom-modal-content">
+        <button class="close-button" (click)="closeZoom()">✕ Close</button>
+    
+        <!-- Reuse the same <app-query> component! -->
+        <app-query
+          [query]="zoomedQuery"
+          [size]="800"
+          (queryChange)="onZoomedQueryChange($event)"
+        ></app-query>
+      </div>
+    </div>
+    }
+    
